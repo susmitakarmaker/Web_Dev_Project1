@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CarePulse - Departments</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="bg-dark text-white py-2">
+        <div class="container d-flex justify-content-between align-items-center"><span class="fw-bold fs-4">🏥 CarePulse
+                Hospital</span>
+            <div id="live-clock" class="badge bg-primary fs-6 p-2"></div>
+        </div>
+    </header>
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-secondary sticky-top">
+        <div class="container">
+            <div class="collapse navbar-collapse">
+                <ul class="navbar-nav mx-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="departments.html">Departments</a></li>
+                    <li class="nav-item"><a class="nav-link" href="doctor-details.html">Doctor Details</a></li>
+                    <li class="nav-item"><a class="nav-link" href="appointment.html">Appointment Form</a></li>
+                    <li class="nav-item"><a class="nav-link" href="signup.html">Sign Up</a></li>
+                    <li class="nav-item"><a class="nav-link" href="login.html">Login</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container my-4">
+
+        <nav aria-label="breadcrumb">
+            <ol class="breadcrumb">
+                <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+                <li class="breadcrumb-item active">Departments</li>
+            </ol>
+        </nav>
+
+        <h2 class="my-4 text-center">Our Specialized Departments</h2>
+
+
+        <div class="accordion mb-5" id="deptAccordion">
+            <div class="accordion-item">
+                <h2 class="accordion-header"><button class="accordion-button" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#collapseOne">Cardiology (Heart Care)</button></h2>
+                <div id="collapseOne" class="accordion-collapse collapse show" data-bs-parent="#deptAccordion">
+                    <div class="accordion-body">Our Cardiology unit provides extensive testing, advanced therapies, and
+                        surgical interventions.</div>
+                </div>
+            </div>
+            <div class="accordion-item">
+                <h2 class="accordion-header"><button class="accordion-button collapsed" type="button"
+                        data-bs-toggle="collapse" data-bs-target="#collapseTwo">Neurology (Brain Care)</button></h2>
+                <div id="collapseTwo" class="accordion-collapse collapse" data-bs-parent="#deptAccordion">
+                    <div class="accordion-body">Expert diagnostic and therapeutic management for disorders affecting the
+                        brain and nervous system.</div>
+                </div>
+            </div>
+        </div>
+
+
+        <div class="row g-4">
+            <div class="col-md-4">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-body">
+                        <h5>Pediatrics</h5>
+                        <p>Healthcare designed explicitly for newborns and children.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-body">
+                        <h5>Orthopedics</h5>
+                        <p>Specialized care for bones, joints, and muscle treatments.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-body">
+                        <h5>Oncology</h5>
+                        <p>Advanced cancer screening and state-of-the-art therapies.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+        <nav class="my-5">
+            <ul class="pagination justify-content-center">
+                <li class="page-item disabled"><a class="page-link" href="#">Previous</a></li>
+                <li class="page-item active"><a class="page-link" href="#">1</a></li>
+                <li class="page-item"><a class="page-link" href="#">2</a></li>
+                <li class="page-item"><a class="page-link" href="#">Next</a></li>
+            </ul>
+        </nav>
+    </div>
+
+    <footer class="bg-dark text-white text-center py-3">
+        <p class="mb-0">&copy; 2026 CarePulse Hospital.</p>
+    </footer>
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script>
+        function updateClock() { document.getElementById('live-clock').innerText = new Date().toLocaleString('en-US', { weekday: 'short', year: 'numeric', month: 'short', day: 'numeric', hour: '2-digit', minute: '2-digit', second: '2-digit' }); }
+        setInterval(updateClock, 1000); updateClock();
+    </script>
+</body>
+
+</html>

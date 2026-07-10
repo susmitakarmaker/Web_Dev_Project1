@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CarePulse - Doctor Details</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="bg-dark text-white py-2">
+        <div class="container d-flex justify-content-between align-items-center"><span class="fw-bold fs-4">🏥 CarePulse
+                Hospital</span>
+            <div id="live-clock" class="badge bg-primary fs-6 p-2"></div>
+        </div>
+    </header>
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-secondary sticky-top">
+        <div class="container">
+            <div class="collapse navbar-collapse">
+                <ul class="navbar-nav mx-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="departments.html">Departments</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="doctor-details.html">Doctor Details</a></li>
+                    <li class="nav-item"><a class="nav-link" href="appointment.html">Appointment Form</a></li>
+                    <li class="nav-item"><a class="nav-link" href="signup.html">Sign Up</a></li>
+                    <li class="nav-item"><a class="nav-link" href="login.html">Login</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container my-5">
+        <div class="row align-items-center bg-light p-4 rounded shadow-sm">
+            <div class="col-md-4 text-center">
+                <div class="bg-secondary text-white rounded d-flex align-items-center justify-content-center mx-auto mb-3"
+                    style="width: 180px; height: 180px; font-size: 4rem;">👨‍⚕️</div>
+            </div>
+            <div class="col-md-8">
+                <h2>Dr. Alexander Bennett, MD</h2>
+                <p class="text-primary fw-bold">Senior Consultant - Chief Cardiologist</p>
+                <p><strong>Experience:</strong> 15+ Years in Interventional Cardiology</p>
+                <p>Dr. Bennett specializes in complex coronary interventions, heart failure treatments, and structural
+                    heart diseases.</p>
+                <a href="appointment.html" class="btn btn-success">Schedule a Visit</a>
+            </div>
+        </div>
+
+        <h4 class="mt-5 mb-3">Other Doctors in This Department</h4>
+        <div class="row g-3">
+            <div class="col-md-4">
+                <div class="border p-3 rounded text-center bg-white shadow-sm">
+                    <h6>Dr. Sarah Jenkins</h6><small class="text-muted">Cardiologist</small>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="border p-3 rounded text-center bg-white shadow-sm">
+                    <h6>Dr. Michael Chang</h6><small class="text-muted">Cardiovascular Surgeon</small>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="border p-3 rounded text-center bg-white shadow-sm">
+                    <h6>Dr. Hema Karmaker</h6><small class="text-muted">Neurologist</small>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="bg-dark text-white text-center py-3">
+        <p class="mb-0">&copy; 2026 CarePulse Hospital.</p>
+    </footer>
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script>
+        function updateClock() { document.getElementById('live-clock').innerText = new Date().toLocaleString('en-US', { weekday: 'short', year: 'numeric', month: 'short', day: 'numeric', hour: '2-digit', minute: '2-digit', second: '2-digit' }); }
+        setInterval(updateClock, 1000); updateClock();
+    </script>
+</body>
+
+</html>

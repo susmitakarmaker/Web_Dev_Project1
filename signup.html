@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CarePulse - Sign Up</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="bg-dark text-white py-2">
+        <div class="container d-flex justify-content-between align-items-center"><span class="fw-bold fs-4">🏥 CarePulse
+                Hospital</span>
+            <div id="live-clock" class="badge bg-primary fs-6 p-2"></div>
+        </div>
+    </header>
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-secondary sticky-top">
+        <div class="container">
+            <div class="collapse navbar-collapse">
+                <ul class="navbar-nav mx-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="departments.html">Departments</a></li>
+                    <li class="nav-item"><a class="nav-link" href="doctor-details.html">Doctor Details</a></li>
+                    <li class="nav-item"><a class="nav-link" href="appointment.html">Appointment Form</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="signup.html">Sign Up</a></li>
+                    <li class="nav-item"><a class="nav-link" href="login.html">Login</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container my-5 col-md-6">
+        <div class="card p-4 shadow-sm">
+            <h3 class="text-center mb-4">Create Patient Account</h3>
+            <form id="signupForm">
+                <div class="row">
+                    <div class="col-md-6 mb-3"><label class="form-label">First Name</label><input type="text"
+                            class="form-control" required></div>
+                    <div class="col-md-6 mb-3"><label class="form-label">Last Name</label><input type="text"
+                            class="form-control" required></div>
+                </div>
+                <div class="mb-3"><label class="form-label">Phone</label><input type="tel" class="form-control"
+                        required></div>
+                <div class="mb-3"><label class="form-label">Email</label><input type="email" class="form-control"
+                        required></div>
+                <div class="mb-3"><label class="form-label">Username</label><input type="text" class="form-control"
+                        required></div>
+                <div class="mb-3"><label class="form-label">Password</label><input type="password" class="form-control"
+                        required></div>
+                <button type="submit" class="btn btn-success w-100">Sign Up</button>
+            </form>
+        </div>
+    </div>
+
+    <footer class="bg-dark text-white text-center py-3">
+        <p class="mb-0">&copy; 2026 CarePulse Hospital.</p>
+    </footer>
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script>
+        function updateClock() { document.getElementById('live-clock').innerText = new Date().toLocaleString('en-US', { weekday: 'short', year: 'numeric', month: 'short', day: 'numeric', hour: '2-digit', minute: '2-digit', second: '2-digit' }); }
+        setInterval(updateClock, 1000); updateClock();
+
+        document.getElementById('signupForm').addEventListener('submit', function (e) {
+            e.preventDefault();
+            alert('✅ Confirmation Popup: Registration Successful!');
+            window.location.href = 'login.html'; // সরাসরি লগইন পেজে নিয়ে যাবে
+        });
+    </script>
+</body>
+
+</html>
